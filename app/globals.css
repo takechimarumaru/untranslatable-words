@@ -1,1 +1,46 @@
 @import "tailwindcss";
+
+/* ---------------------------------------------------------------------------
+   Design tokens — see DESIGN.md §2 / §4 for the canonical palette and
+   typography rationale.
+
+   Names follow Tailwind v4's @theme convention (--color-*, --font-*) so
+   utilities like bg-bg-base / text-text-primary / font-serif are generated
+   automatically and CSS variables are exported for direct var() usage.
+   --------------------------------------------------------------------------- */
+@theme {
+  --color-bg-base: #0A0A0A;
+  --color-text-primary: #E8DDC8;
+  --color-accent: #C97BA8;
+
+  --color-cat-emotion: #C97BA8;
+  --color-cat-nature: #7BB4C9;
+  --color-cat-between-people: #D4A85A;
+  --color-cat-living: #9BC9A8;
+
+  --font-serif: Georgia, "Times New Roman", serif;
+  --font-serif-ja: "Noto Serif JP", serif;
+  --font-mono: "Courier New", "Consolas", monospace;
+}
+
+html,
+body {
+  background: var(--color-bg-base);
+  color: var(--color-text-primary);
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  min-height: 100dvh;
+  overflow-x: hidden;
+  /* iOS Safari: kill the rubber-band so vertical swipes never escape into
+     a parent scroll container (DESIGN.md §13). */
+  overscroll-behavior: none;
+  /* Block horizontal browser gestures while leaving vertical swipes free. */
+  touch-action: pan-y;
+  font-family: var(--font-serif-ja);
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
