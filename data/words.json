@@ -1,0 +1,20 @@
+[
+  {
+    "id": "saudade",
+    "word": "Saudade",
+    "word_display": "Saudade",
+    "pronunciation_ipa": "/sɐwˈðað(ɨ)/",
+    "pronunciation_ja": "サウダージ",
+    "language": "ポルトガル語",
+    "language_en": "Portuguese",
+    "language_code": "pt-PT",
+    "region": "Iberia",
+    "origin_country": "Portugal",
+    "origin_coords": [39.4, -8.2],
+    "category": "emotion",
+    "meaning_short": "過ぎ去ったもの、もう会えない誰か、失われた可能性への、甘く切ない憧憬。",
+    "meaning_long": "ポルトガル語圏で深く愛される情緒語。喪失と愛着、ノスタルジアと希望が重なり合った、特定の対象に向けられた静かな痛みを伴う想い。",
+    "japanese_note": "日本語では「郷愁」「ノスタルジア」と訳されることが多いが、saudade は単なる過去への懐かしさではない。「もう戻らないものを、それでも今ここで愛しつづける」という、現在進行形の想いを含む。",
+    "tags": ["loss", "longing", "memory", "love", "melancholy"]
+  }
+]
